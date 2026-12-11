@@ -230,12 +230,42 @@ def main():
     #         - En el informe: ¿aporta algo frente a las barras?
     # ------------------------------------------------------------------
 
+    # Gráfico de pastel por región
+    fig, ax = plt.subplots(figsize=(6, 4))
+
+    frecuencia_region.plot(
+        kind="pie",
+        autopct="%.1f%%",
+        startangle=90,
+        colors=[AZUL, ORO],
+        ax=ax
+    )
+
+    ax.set_title("Proporción de días por región")
+    ax.set_ylabel("")
+
+    guardar(fig, "pastel_dias_region")
+
     # ------------------------------------------------------------------
     # TODO 8: pastel de sucursal (5 categorías)
     #         - mismo esquema, con la participación por volumen
     #         - guardar "pastel_volumen_sucursal"
     #         - En el informe: ¿se distingue la porción mayor de la segunda?
     # ------------------------------------------------------------------
+
+    fig, ax = plt.subplots(figsize=(7, 5))
+
+    volumen_sucursal.plot(
+        kind="pie",
+        autopct="%.1f%%",
+        startangle=90,
+        ax=ax
+    )
+
+    ax.set_title("Participación de ventas por sucursal")
+    ax.set_ylabel("")
+
+    guardar(fig, "pastel_volumen_sucursal")
 
     # ------------------------------------------------------------------
     # TODO 9: imprime las tablas de referencia y confirma los 6 gráficos
