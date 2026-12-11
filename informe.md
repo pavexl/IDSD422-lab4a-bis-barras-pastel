@@ -84,16 +84,3 @@ Guayaquil Centro presenta la mayor participación en las ventas, con el 25.4%, s
 ## 6. Interpretación para gerencia
 
 Los resultados muestran que la región Costa tiene un mayor rendimiento promedio diario, con USD 2.212,36, frente a USD 1.588,05 de Sierra. Sin embargo, Sierra acumula más ventas totales (USD 266.792) porque registra 168 días de venta, mientras que Costa registra 112 días. Esta diferencia demuestra que tener más días registrados no significa necesariamente vender más por día. Se recomienda a gerencia analizar las estrategias comerciales de Costa para identificar oportunidades de mejora y aplicarlas en Sierra.
-
-## Checklist antes de entregar
-
-- [ ] Las tablas cierran en 280 y 1.0.
-- [ ] Los títulos dicen qué se muestra.
-- [ ] Los ejes tienen unidades.
-- [ ] Las barras arrancan en cero.
-- [ ] Las barras de sucursal están ordenadas y son horizontales.
-- [ ] El pastel de región tiene una frase de evaluación.
-- [ ] El pastel de sucursal tiene un diagnóstico.
-- [ ] Cada gráfico tiene 2–3 líneas de interpretación con cifras.
-- [ ] El código corre desde la raíz del repositorio.
-- [ ] Los gráficos están guardados en `figuras/`.
