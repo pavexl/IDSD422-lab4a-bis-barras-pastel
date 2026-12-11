@@ -272,6 +272,42 @@ def main():
     #         Pista: print(pd.DataFrame({...})) y un print final.
     # ------------------------------------------------------------------
 
+    # Tabla de referencia por región
+    tabla_region_final = pd.DataFrame({
+        "Dias": frecuencia_region,
+        "Proporcion (%)": relativa_region * 100,
+        "Ventas (USD)": volumen_region,
+        "Media diaria (USD)": media_region
+    })
+
+    print("\nTabla de referencia por región:")
+    print(tabla_region_final.round(2))
+
+    # Tabla de referencia por sucursal
+    tabla_sucursal_final = pd.DataFrame({
+        "Dias": frecuencia_sucursal,
+        "Proporcion (%)": relativa_sucursal * 100,
+        "Ventas (USD)": volumen_sucursal,
+        "Media diaria (USD)": media_sucursal
+    })
+
+    print("\nTabla de referencia por sucursal:")
+    print(tabla_sucursal_final.round(2))
+
+    # Confirmación de los seis gráficos
+    graficos = [
+        "barras_dias_region.png",
+        "barras_dias_sucursal.png",
+        "barras_volumen_region.png",
+        "barras_volumen_sucursal.png",
+        "pastel_dias_region.png",
+        "pastel_volumen_sucursal.png"
+    ]
+
+    print("\nVerificación de gráficos:")
+    for grafico in graficos:
+        print(grafico, ":", (SALIDA / grafico).exists())
+
     print(f"Listo: revisa los gráficos en {SALIDA}/")
 
 
